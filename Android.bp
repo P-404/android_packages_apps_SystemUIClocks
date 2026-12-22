@@ -127,6 +127,16 @@ android_app {
     asset_dirs: ["clocks/numoverlap/assets"],
 }
 
+// Stack: tall, thin drawn digits ("16" over "45") under the date row, with a charging scale.
+android_app {
+    name: "SystemUIClocks-Stack",
+    defaults: ["P404ClocksAppDefaults"],
+    manifest: "clocks/stack/AndroidManifest.xml",
+    srcs: ["clocks/stack/src/**/*.kt"],
+    resource_dirs: ["clocks/stack/res"],
+    asset_dirs: ["clocks/stack/assets"],
+}
+
 android_app {
     name: "SystemUIClocks-Weather",
     defaults: ["P404ClocksAppDefaults"],

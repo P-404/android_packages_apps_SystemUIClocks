@@ -124,7 +124,7 @@ abstract class DigitalClockFaceView(context: Context, messageBuffer: MessageBuff
         digitalClockTextViewMap.forEach { (_, view) -> view.animateCharge() }
     }
 
-    fun updateColors(assets: AssetLoader, theme: ThemeConfig) {
+    open fun updateColors(assets: AssetLoader, theme: ThemeConfig) {
         digitalClockTextViewMap.forEach { (_, view) -> view.updateColors(assets, theme) }
         invalidate()
     }

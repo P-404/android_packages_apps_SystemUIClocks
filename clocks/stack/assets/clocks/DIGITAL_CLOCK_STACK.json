@@ -1,0 +1,24 @@
+{
+    "id": "DIGITAL_CLOCK_STACK",
+    "name": "@string/digital_clock_stack_name",
+    "description": "@string/digital_clock_stack_description",
+    "thumbnail": "@drawable/stack_thumbnail",
+    "large": {
+        "layers": [
+            {
+                "type": "composed-digital-hand",
+                "customizedView": "StackClock",
+                "digitalLayers": []
+            }
+        ]
+    },
+    "small": {
+        "layers": [
+            {
+                "type": "composed-digital-hand",
+                "customizedView": "StackClockSmall",
+                "digitalLayers": []
+            }
+        ]
+    }
+}

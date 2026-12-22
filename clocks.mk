@@ -9,5 +9,6 @@ PRODUCT_PACKAGES += \
     SystemUIClocks-Inflate \
     SystemUIClocks-Metro \
     SystemUIClocks-NumOverlap \
+    SystemUIClocks-Stack \
     SystemUIClocks-Weather \
     SystemUIClocks-Words

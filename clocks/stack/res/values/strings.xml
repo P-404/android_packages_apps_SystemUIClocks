@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Project 404. Licensed under the Apache License, Version 2.0. -->
+<resources>
+    <string name="digital_clock_stack_name">Stack</string>
+    <string name="digital_clock_stack_description">Tall, thin stacked digits</string>
+</resources>

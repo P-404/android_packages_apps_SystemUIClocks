@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Project 404. Licensed under the Apache License, Version 2.0. -->
+<!-- Two stacked lines of thin digits ("16" over "45"), drawn as strokes like the clock. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="68dp"
+    android:height="72dp"
+    android:viewportWidth="68"
+    android:viewportHeight="72">
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M28,6 L28,34 M28,6 L23.5,10.5 M36,22.5 L36,13 A5,5 0 0 1 46,13 M36,22.5 A5,5 0 0 1 46,22.5 L46,29 A5,5 0 0 1 36,29 Z M30,66 L30,38 L22,58 L33,58 M46,38 L37,38 L36.5,48 L41,48 A5,5 0 0 1 46,53 L46,61 A5,5 0 0 1 36,61" />
+</vector>
